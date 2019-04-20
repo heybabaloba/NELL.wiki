@@ -21,7 +21,7 @@ No advertising of any kind is allowed on this server, or by unsolicited direct m
 NSFW stands for Not Safe For Work, and NSFL stands for Not Safe For Life.
 This includes violence, abuse, gore, pornography, sexually explicit/suggestive images or messages etc.
 
-``6.`` No useless mentions.
+``6.`` **No useless mentions.**
 Don't mention users randomly or for useless/invalid reasons. Only ping @Moderator when there are no Moderators online!
 Don't try to mention @everyone or @here. 
 
