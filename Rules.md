@@ -6,8 +6,9 @@ You must follow Discord Terms of Service (<https://discordapp.com/terms>) and th
 ``1.`` **Be friendly and respectful to others.**
 Don't post things that are malicious, disturbing, or violent. Respect others, including their boundaries and opinions. Don't troll or post anything overtly offensive or disturbing. Use common sense. 
 
-``2.`` **Use mainly English and/or Norwegian.***
-By Norwegian we refer to bokmål and nynorsk. If you wish to use recognised, yet unofficial forms such as riksmål and høgnorsk, please keep it in #international-general or #off-topic only, to avoid confusing learners, especially beginners.
+``2.`` **Use mainly English and/or Norwegian.**
+By Norwegian we refer to bokmål and nynorsk. If you wish to use an unofficial form of Norwegian such as riksmål and høgnorsk, please keep it in #international-general or #off-topic only, to avoid confusing learners, especially beginners.
+As for dialects keep it in #off-topic only, unless it is for educational purposes then you may use it in #dialekter.
 Channels designated for other languages, such as #international-general, are of course exceptions to this rule.
 
 ``3.`` **No spam. **
