@@ -16,7 +16,7 @@
 
 * Ved norsk refererer vi til bokmål og nynorsk. Hvis du ønsker å bruke en uoffisiell form for norsk som riksmål og høgnorsk, bruk det bare #international-general eller #off-topic, for å unngå å forvirrende de som lærer norsk, spesielt nybegynnere.
 * Når det gjelder dialekter, vennligst bruk det bare #off-topic. Hvis formålet er for å lære, kan du bruke det i #dialekt.
-* Kanaler som er angitt for andre språk, for eksempel #internasjonalt generelt, er selvsagt unntak fra denne regelen.
+* Kanaler som er angitt for andre språk, for eksempel #internasjonalt generelt, er selvsagt unntatt fra denne regelen.
 
 
 ``3.`` **Ingen spam.**
@@ -41,7 +41,7 @@
 `` 6.`` **Ingen ubrukelige pinger.**
 
 * Ikke nevnt brukere tilfeldig eller for ubrukelige/ugyldige grunner.
-* Bare ping @Moderator når ingen Moderatorer er på.
+* Bare ping @Moderator når ingen Moderatorer er på!
 * Ikke prøv å nevne @everyone eller @here.
 
 
