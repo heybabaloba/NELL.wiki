@@ -34,11 +34,11 @@
 
 `` 5.`` **Ingen ITFA/ITFL.**
 
-* ITFA står for Ikke Trygt For Arbeid, og NSFL står for Ikke Trygt For Liv.
+* ITFA står for Ikke Trygt For Arbeid, og ITFL står for Ikke Trygt For Liv.
 * Dette inkluderer vold, misbruk, gore, pornografi, seksuelle/seksuelt ladende bilder eller meldinger etc.
 
 
-`` 6.`` **Ingen ubrukelige pinger.**
+`` 6.`` **Ingen tilfeldige pinger.**
 
 * Ikke nevnt brukere tilfeldig eller for ubrukelige/ugyldige grunner.
 * Bare ping @Moderator når ingen Moderatorer er på!
@@ -55,7 +55,7 @@
 * Hvis du forlater serveren, eller overfører til en annen konto, må alle rollene bli gjennopptjent eller tilordnet.
 
 
-``7.`` **Vennligst hold diskusjoner om selvmord, selvskade og andre skadelige emner som kan påvirke andres mentale helse, utenfor denne serveren.**
+``9.`` **Vennligst hold diskusjoner om selvmord, selvskade og andre skadelige emner som kan påvirke andres mentale helse, utenfor denne serveren.**
 
 * Vi bryr oss og forstår hvor store en kamp det kan være, men vi føler oss ikke godt nok rustet til å håndtere disse emnene selv.
 * Vi oppfordrer deg til å komme i kontakt med noen du stoler på, eller en hjelpetelefon som er bedre rustet til å lære deg hvordan du kan hjelpe deg selv.
