@@ -11,7 +11,7 @@ By Norwegian we refer to bokmål and nynorsk. If you wish to use an unofficial f
 As for dialects keep it in #off-topic only, unless it is for educational purposes then you may use it in #dialekter.
 Channels designated for other languages, such as #international-general, are of course exceptions to this rule.
 
-``3.`` **No spam. **
+``3.`` **No spam.**
 This includes messages, commands, mentions, emojis etc. Copypastas, especially fear mongering ones, are forbidden as well. Try to keep your messages condensed. 
 
 ``4.`` **No advertising.**
