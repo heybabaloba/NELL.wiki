@@ -16,7 +16,7 @@ Når det gjelder dialekter, vennligst bruk det bare #off-topic. Hvis formålet e
 Kanaler som er angitt for andre språk, for eksempel #internasjonalt generelt, er selvsagt unntak fra denne regelen.
 
 
-``3.`` **No spam.**
+``3.`` **Ingen spam.**
 
 Dette inkluderer meldinger, kommandoer, pinging, emojier, etc. Copypastaer, spesielt de laget for å spre frykt, er også forbudt. Prøv å holde meldingene dine kondensert.
 
@@ -45,7 +45,7 @@ Det forventes at du bruker sunn fornuft.
 
 `` 8.`` **Ingen etterlignelser av innfødte, ansatte eller boter.**
 
-Hvis du forlater serveren, eller overfører til en annen konto, må alle rollene bli gjenopptjent eller tilordnet.
+Hvis du forlater serveren, eller overfører til en annen konto, må alle rollene bli gjennopptjent eller tilordnet.
 
 
 ``7.`` **Vennligst hold diskusjoner om selvmord, selvskade og andre skadelige emner som kan påvirke andres mentale helse, utenfor denne serveren.**
