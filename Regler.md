@@ -62,3 +62,5 @@
 
 
 :star: Pass alltid på å lese kanal emnen av kanalen du bruker, fordi den kan ha flere regler og/eller informasjon som bare er relevant for den kanalen.
+
+NELL er ikke en politisk server, og selv om politikk ikke er strengt forbudt, burde du prøve å holde det til en minimum.
