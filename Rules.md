@@ -55,3 +55,5 @@
 
 
 :star: Always make sure to read the channel topics of whatever channel you're using, because it may have additional rules and/or information only relevant to that channel.
+
+NELL is not a politics server, and while politics aren't strictly forbidden, try to keep it to a minimum.
